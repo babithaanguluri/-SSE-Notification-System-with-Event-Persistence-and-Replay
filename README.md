@@ -74,3 +74,7 @@ You should see the message arrive instantly in your first terminal.
 - **`POST /api/events/channels/unsubscribe`**: Unregister user. Body: `{ userId, channel }`
 - **`GET /api/events/history?channel=...`**: Fetch historic notifications for a given channel.
 - **`GET /api/events/status`**: Server health and connection counts.
+
+
+## Development Notes
+
